@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Book Appointment • CarePlus Hospital</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700;900&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<!-- ===== HEADER ===== -->
+<header class="header">
+  <nav class="container nav" aria-label="Primary">
+    <a class="logo" href="index.html" aria-label="Home">
+      <img src="care.png" alt="" />
+      <span>CarePlus Hospital</span>
+    </a>
+    <button id="hamburger" class="hamburger" aria-label="Toggle menu">☰</button>
+    <div class="menu" role="menu">
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="doctors.html">Doctors</a>
+      <li>
+        <a href="departments.html">Departments ▾</a>
+        <div class="dropdown">
+          <a href="departments.html#cardiology">Cardiology</a>
+          <a href="departments.html#orthopedics">Orthopedics</a>
+          <a href="departments.html#pediatrics">Pediatrics</a>
+          <a href="departments.html#neurology">Neurology</a>
+        </div>
+      </li>
+      <a href="appointment.html">Book Appointment</a>
+      <a href="contact.html">Contact</a>
+    </div>
+    <div class="nav-actions">
+      <button id="themeToggle" aria-label="Toggle theme">🌓</button>
+      <a class="btn" href="Appointment.html">Book Now</a>
+    </div>
+  </nav>
+</header>
+
+<!-- ===== HERO ===== -->
+<section class="hero-appointment">
+  <div class="hero-overlay"></div>
+  <div class="hero-text">
+    <h1>Book Your Appointment Online</h1>
+    <p>Quickly schedule your visit with our expert doctors at CarePlus Hospital. Safe, fast, and convenient.</p>
+    <a href="#appointment-form" class="btn">Book Now</a>
+  </div>
+  <div class="hero-img">
+    <img src="ap.jpg" alt="Online Appointment">
+  </div>
+</section>
+
+<!-- ===== APPOINTMENT FORM ===== -->
+<section class="appointment section container" id="appointment-form">
+  <div id="confirmation-message" class="confirmation-message" style="display: none;"></div>
+
+  <h2>Schedule Your Appointment</h2>
+  <p>Fill out the form below and select your preferred doctor, department, and time slot.</p>
+
+  <form class="appointment-form">
+    <!-- Personal Info -->
+    <div class="form-group">
+      <label for="name">Full Name</label>
+      <input type="text" id="name" placeholder="Enter your full name" required>
+    </div>
+    <div class="form-group">
+      <label for="email">Email Address</label>
+      <input type="email" id="email" placeholder="Enter your email" required>
+    </div>
+    <div class="form-group">
+      <label for="phone">Phone Number</label>
+      <input type="tel" id="phone" placeholder="Enter your phone number" required>
+    </div>
+
+    <!-- Appointment Info -->
+    <div class="form-group">
+      <label for="department">Select Department</label>
+      <select id="department" required>
+        <option value="">--Choose Department--</option>
+        <option value="cardiology">Cardiology</option>
+        <option value="orthopedics">Orthopedics</option>
+        <option value="pediatrics">Pediatrics</option>
+        <option value="neurology">Neurology</option>
+        <option value="gynecology">Gynecology</option>
+        <option value="ent">ENT</option>
+        <option value="oncology">Oncology</option>
+      </select>
+    </div>
+
+    <div class="form-group">
+      <label for="doctor">Select Doctor</label>
+      <select id="doctor" required>
+        <option value="">--Choose Doctor--</option>
+        <option value="dr-sarah">Dr. Sarah Khan - Cardiologist</option>
+        <option value="dr-ali">Dr. Ali Raza - Orthopedic Surgeon</option>
+        <option value="dr-maria">Dr. Maria Qureshi - Pediatrician</option>
+        <option value="dr-ahmed">Dr. Ahmed Siddiqui - Neurologist</option>
+        <option value="dr-nida">Dr. Nida Farooq - Gynecologist</option>
+        <option value="dr-imran">Dr. Imran Tariq - ENT</option>
+        <option value="dr-ayesha">Dr. Ayesha Malik - Oncologist</option>
+      </select>
+    </div>
+
+    <div class="form-group">
+      <label for="date">Select Date</label>
+      <input type="date" id="date" required>
+    </div>
+
+    <div class="form-group">
+      <label for="time">Select Time Slot</label>
+      <select id="time" required>
+        <option value="">--Choose Time--</option>
+        <option value="09:00">09:00 AM</option>
+        <option value="10:00">10:00 AM</option>
+        <option value="11:00">11:00 AM</option>
+        <option value="12:00">12:00 PM</option>
+        <option value="14:00">02:00 PM</option>
+        <option value="15:00">03:00 PM</option>
+        <option value="16:00">04:00 PM</option>
+      </select>
+    </div>
+
+    <div class="form-group">
+      <label for="notes">Additional Notes</label>
+      <textarea id="notes" rows="4" placeholder="Any specific symptoms or requests"></textarea>
+    </div>
+
+    <button type="submit" class="btn">Confirm Appointment</button>
+  </form>
+</section>
+
+<!-- ===== SERVICES INFO ===== -->
+<section class="services section container">
+  <h2>Our Services</h2>
+  <div class="grid-3">
+    <div class="card">
+      <h3>Online Consultation</h3>
+      <p>Get medical advice from home via secure video calls with our specialists.</p>
+    </div>
+    <div class="card">
+      <h3>Emergency Booking</h3>
+      <p>Quickly schedule urgent appointments with priority in emergency cases.</p>
+    </div>
+    <div class="card">
+      <h3>Follow-Up Visits</h3>
+      <p>Track your recovery and schedule follow-up appointments with your doctor.</p>
+    </div>
+    <div class="card">
+      <h3>Advanced Diagnostics</h3>
+      <p>State-of-the-art lab and imaging services for accurate, fast test results.</p>
+    </div>
+
+    <div class="card">
+      <h3>Pharmacy & Medicine Delivery</h3>
+      <p>Order prescriptions easily with our in-house pharmacy and home delivery service.</p>
+    </div>
+
+    <div class="card">
+      <h3>Wellness & Preventive Care</h3>
+      <p>Comprehensive health check-ups and personalized wellness programs to keep you healthy.</p>
+    </div>
+
+  </div>
+</section>
+
+<!-- ===== FAQ ===== -->
+<section class="faq section container">
+  <h2>Frequently Asked Questions</h2>
+  <div class="faq-item">
+    <h4>Can I reschedule my appointment?</h4>
+    <p>Yes, you can update your appointment details at least 24 hours in advance through our portal.</p>
+  </div>
+  <div class="faq-item">
+    <h4>Do you accept insurance?</h4>
+    <p>We accept most major insurance providers. Please bring your insurance details.</p>
+  </div>
+  <div class="faq-item">
+    <h4>Can I choose my preferred doctor?</h4>
+    <p>Yes, the form allows you to select any of our available specialists.</p>
+  </div>
+</section>
+
+<!-- ===== CTA ===== -->
+<section class="cta-doctors section container">
+  <h2>Need Urgent Medical Care?</h2>
+  <p>Our team is ready to help. Book your appointment now and get priority care.</p>
+  <a href="#appointment-form" class="btn">Book Now</a>
+</section>
+
+<footer class="footer">
+  <div class="container footer-grid">
+    <div class="footer-brand">
+      <div class="logo">
+        <img src="care.png" alt="CarePlus Hospital Logo">
+        <span>CarePlus Hospital</span>
+      </div>
+      <p class="tagline">World-class care with compassion. ISO 9001:2015 certified.</p>
+      <p class="tag">Updated: 2025</p>
+    </div>
+    <div class="footer-links">
+      <h4>Departments</h4>
+      <ul>
+        <li><a href="departments.html#cardiology">Cardiology</a></li>
+        <li><a href="departments.html#orthopedics">Orthopedics</a></li>
+        <li><a href="departments.html#pediatrics">Pediatrics</a></li>
+        <li><a href="departments.html#neurology">Neurology</a></li>
+      </ul>
+    </div>
+    <div class="footer-links">
+      <h4>Quick Links</h4>
+      <ul>
+        <li><a href="appointment.html">Book Appointment</a></li>
+        <li><a href="departments.html">Departments</a></li>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+    <div class="footer-contact">
+      <h4>Contact</h4>
+      <p>Bahria Town, Pakistan</p>
+      <p>+92-5576123-456</p>
+      <p>care@careplus.example</p>
+      <a class="btn ghost" href="appointment.html">Get Started</a>
+    </div>
+  </div>
+  <div class="container footer-bottom">
+    <small>© 2025 CarePlus Hospital. All rights reserved.</small>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
